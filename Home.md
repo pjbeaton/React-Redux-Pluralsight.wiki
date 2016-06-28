@@ -1,1 +1,1 @@
-This is the first react project I am undertaking.  I am following the pluralsight course by Cory Hart for React, Redux and ES6 at https://app.pluralsight.com/library/courses/react-redux-react-router-es6/.  
+This is the first react project I am undertaking.  I am following the pluralsight course by Cory House for React, Redux and ES6 at https://app.pluralsight.com/library/courses/react-redux-react-router-es6/.  
